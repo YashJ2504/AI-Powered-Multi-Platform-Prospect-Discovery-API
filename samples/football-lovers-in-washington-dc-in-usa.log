@@ -1,0 +1,17 @@
+2026-11-29 23:58:32,729 INFO app.services.llm_service: llm stage=query_understanding model=gpt-5.4-mini in=783 out=93 ms=3132
+2026-11-29 23:58:32,730 INFO app.services.prospect_service: intent: {"is_valid_prospect_query":true,"rejection_reason":null,"interest":"Football","audience":"Football lovers","target_type":"individual","location":{"city":"Washington DC","state":"District of Columbia","country":"USA","country_code":"us"},"location_aliases":["Washington DC","Washington, D.C.","DC"],"keywords":["football","NFL","soccer","Commanders"],"role_terms":[]}
+2026-11-29 23:58:33,106 WARNING app.platforms.youtube: YouTube API quota/permission error; falling back to indexed search
+2026-11-29 23:58:39,769 INFO app.services.prospect_service: platform=Google status=ok candidates=7 ms=1427
+2026-11-29 23:58:39,769 INFO app.services.prospect_service: platform=LinkedIn status=ok candidates=9 ms=2453
+2026-11-29 23:58:39,769 INFO app.services.prospect_service: platform=X status=ok candidates=9 ms=2465
+2026-11-29 23:58:39,769 INFO app.services.prospect_service: platform=YouTube status=ok candidates=4 ms=6892
+2026-11-29 23:58:39,769 INFO app.services.prospect_service: platform=Instagram status=ok candidates=1 ms=5423
+2026-11-29 23:58:39,769 INFO app.services.prospect_service: platform=WhatsApp status=ok candidates=0 ms=3321
+2026-11-29 23:58:39,769 INFO app.services.prospect_service: platform=Facebook status=ok candidates=8 ms=7038
+2026-11-29 23:58:39,770 INFO app.services.prospect_service: platform=Email status=ok candidates=3 ms=6565
+2026-11-29 23:58:39,770 INFO app.services.prospect_service: platform=Threads status=ok candidates=8 ms=5937
+2026-11-29 23:58:39,770 INFO app.services.prospect_service: candidates=46 after_prefilter=46
+2026-11-29 23:58:43,292 INFO app.services.llm_service: llm stage=relevance model=gpt-5.4-mini in=1094 out=349 ms=3516
+2026-11-29 23:58:49,780 INFO app.services.llm_service: llm stage=relevance model=gpt-5.4-mini in=3853 out=2238 ms=10009
+2026-11-29 23:58:49,781 INFO app.services.prospect_service: relevant=12
+2026-11-29 23:58:49,782 INFO app.services.prospect_service: done query='Football lovers in Washington DC in USA' prospects=12 total_ms=20185 stages={'understand': 3133, 'discover': 7039, 'relevance': 10012, 'enrich': 0, 'consolidate': 0} llm_calls=3 llm_in=5730 llm_out=2680

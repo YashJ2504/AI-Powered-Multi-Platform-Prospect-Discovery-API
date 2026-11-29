@@ -1,0 +1,22 @@
+2026-11-30 00:30:20,491 INFO app.services.llm_service: llm stage=query_understanding model=gpt-5.4-mini in=784 out=107 ms=5157
+2026-11-30 00:30:20,492 INFO app.services.prospect_service: intent: {"is_valid_prospect_query":true,"rejection_reason":null,"interest":"Digital marketing","audience":"Digital marketing agency owners","target_type":"business","location":{"city":"New York","state":"New York","country":"USA","country_code":"us"},"location_aliases":["New York","New York City","NYC"],"keywords":["digital marketing","marketing agency","SEO","PPC","social media marketing"],"role_terms":["owner","founder","CEO"]}
+2026-11-30 00:30:20,863 WARNING app.platforms.youtube: YouTube API quota/permission error; falling back to indexed search
+2026-11-30 00:30:35,509 INFO app.services.prospect_service: platform=Google status=ok candidates=9 ms=5414
+2026-11-30 00:30:35,509 INFO app.services.prospect_service: platform=LinkedIn status=ok candidates=20 ms=2923
+2026-11-30 00:30:35,509 INFO app.services.prospect_service: platform=X status=ok candidates=14 ms=6130
+2026-11-30 00:30:35,509 INFO app.services.prospect_service: platform=YouTube status=timeout candidates=0 ms=15014 error=platform timed out
+2026-11-30 00:30:35,509 INFO app.services.prospect_service: platform=Instagram status=ok candidates=9 ms=7375
+2026-11-30 00:30:35,509 INFO app.services.prospect_service: platform=WhatsApp status=ok candidates=1 ms=8203
+2026-11-30 00:30:35,509 INFO app.services.prospect_service: platform=Facebook status=timeout candidates=0 ms=15014 error=platform timed out
+2026-11-30 00:30:35,509 INFO app.services.prospect_service: platform=Email status=ok candidates=1 ms=13574
+2026-11-30 00:30:35,509 INFO app.services.prospect_service: platform=Threads status=ok candidates=17 ms=12980
+2026-11-30 00:30:35,510 INFO app.services.prospect_service: candidates=70 after_prefilter=66
+2026-11-30 00:30:44,188 INFO app.services.llm_service: llm stage=relevance model=gpt-5.4-mini in=2604 out=1726 ms=8672
+2026-11-30 00:30:46,128 INFO app.services.llm_service: llm stage=relevance model=gpt-5.4-mini in=3642 out=2193 ms=10617
+2026-11-30 00:30:46,129 INFO app.services.relevance_service: dropped https://vimeo.com: domain does not match 'SEO Services New York' (likely a directory/listing)
+2026-11-30 00:30:46,130 INFO app.services.relevance_service: dropped https://www.dial911fordesign.com: domain does not match 'DS&P Digital Marketing Agency' (likely a directory/listing)
+2026-11-30 00:30:46,139 INFO app.services.relevance_service: dropped https://tbilistings.com: domain does not match 'Muse Marketing Agency | New York — NY, US' (likely a directory/listing)
+2026-11-30 00:30:46,140 INFO app.services.prospect_service: relevant=40
+2026-11-30 00:30:46,215 INFO app.services.profile_extractor: robots.txt disallows https://www.finnpartners.com
+2026-11-30 00:30:52,077 INFO app.services.prospect_service: done query='Digital marketing agency owners in New York USA' prospects=25 total_ms=36743 stages={'understand': 5158, 'discover': 15016, 'relevance': 10631, 'enrich': 5924, 'consolidate': 12} llm_calls=3 llm_in=7030 llm_out=4026
+2026-11-30 00:30:52,077 INFO app.services.prospect_service: not caching degraded response for 'Digital marketing agency owners in New York USA'

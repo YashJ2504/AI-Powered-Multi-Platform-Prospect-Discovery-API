@@ -1,0 +1,132 @@
+{
+  "measured_at": "2026-11-29 23:55",
+  "runs_per_model": 2,
+  "results": [
+    {
+      "model": "gpt-5.4-mini",
+      "reasoning_effort": "low",
+      "intent_accuracy": "9/10",
+      "intent_latency_ms_p50": 2941,
+      "intent_latency_ms_p95": 3387,
+      "intent_tokens_avg": [
+        782,
+        157
+      ],
+      "relevance_accuracy": "17/20",
+      "relevance_latency_ms_p50": 6349,
+      "relevance_tokens_avg_10_items": [
+        1019,
+        809
+      ],
+      "errors": []
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "reasoning_effort": "none",
+      "intent_accuracy": "10/10",
+      "intent_latency_ms_p50": 2438,
+      "intent_latency_ms_p95": 2749,
+      "intent_tokens_avg": [
+        782,
+        101
+      ],
+      "relevance_accuracy": "18/20",
+      "relevance_latency_ms_p50": 4230,
+      "relevance_tokens_avg_10_items": [
+        1019,
+        501
+      ],
+      "errors": []
+    },
+    {
+      "model": "gpt-5.4-nano",
+      "reasoning_effort": "low",
+      "intent_accuracy": "4/10",
+      "intent_latency_ms_p50": 2655,
+      "intent_latency_ms_p95": 3067,
+      "intent_tokens_avg": [
+        782,
+        105
+      ],
+      "relevance_accuracy": "18/20",
+      "relevance_latency_ms_p50": 6817,
+      "relevance_tokens_avg_10_items": [
+        1019,
+        679
+      ],
+      "errors": []
+    },
+    {
+      "model": "gpt-5-mini",
+      "reasoning_effort": "minimal",
+      "intent_accuracy": "9/10",
+      "intent_latency_ms_p50": 3464,
+      "intent_latency_ms_p95": 4189,
+      "intent_tokens_avg": [
+        782,
+        152
+      ],
+      "relevance_accuracy": "16/20",
+      "relevance_latency_ms_p50": 7358,
+      "relevance_tokens_avg_10_items": [
+        1019,
+        573
+      ],
+      "errors": []
+    },
+    {
+      "model": "gpt-5-nano",
+      "reasoning_effort": "minimal",
+      "intent_accuracy": "7/10",
+      "intent_latency_ms_p50": 2676,
+      "intent_latency_ms_p95": 2880,
+      "intent_tokens_avg": [
+        782,
+        142
+      ],
+      "relevance_accuracy": "15/20",
+      "relevance_latency_ms_p50": 3953,
+      "relevance_tokens_avg_10_items": [
+        1019,
+        627
+      ],
+      "errors": []
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "reasoning_effort": null,
+      "intent_accuracy": "7/10",
+      "intent_latency_ms_p50": 2454,
+      "intent_latency_ms_p95": 2611,
+      "intent_tokens_avg": [
+        784,
+        90
+      ],
+      "relevance_accuracy": "16/20",
+      "relevance_latency_ms_p50": 7096,
+      "relevance_tokens_avg_10_items": [
+        1021,
+        534
+      ],
+      "errors": []
+    },
+    {
+      "model": "gpt-4o-mini",
+      "reasoning_effort": null,
+      "intent_accuracy": "10/10",
+      "intent_latency_ms_p50": 2591,
+      "intent_latency_ms_p95": 2845,
+      "intent_tokens_avg": [
+        784,
+        93
+      ],
+      "relevance_accuracy": "16/20",
+      "relevance_latency_ms_p50": 7664,
+      "relevance_tokens_avg_10_items": [
+        1021,
+        497
+      ],
+      "errors": []
+    }
+  ]
+}

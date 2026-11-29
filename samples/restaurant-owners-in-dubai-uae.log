@@ -1,0 +1,17 @@
+2026-11-30 00:01:13,477 INFO app.services.llm_service: llm stage=query_understanding model=gpt-5.4-mini in=781 out=100 ms=3201
+2026-11-30 00:01:13,478 INFO app.services.prospect_service: intent: {"is_valid_prospect_query":true,"rejection_reason":null,"interest":"Restaurants","audience":"Restaurant owners","target_type":"business","location":{"city":"Dubai","state":"Dubai","country":"UAE","country_code":"ae"},"location_aliases":["Dubai","Dubai UAE","Dubai, UAE"],"keywords":["restaurant","restaurants","dining","hospitality","F&B"],"role_terms":["owner","founder","CEO"]}
+2026-11-30 00:01:13,868 WARNING app.platforms.youtube: YouTube API quota/permission error; falling back to indexed search
+2026-11-30 00:01:27,938 INFO app.services.prospect_service: platform=Google status=ok candidates=1 ms=3427
+2026-11-30 00:01:27,938 INFO app.services.prospect_service: platform=LinkedIn status=ok candidates=2 ms=3812
+2026-11-30 00:01:27,938 INFO app.services.prospect_service: platform=X status=ok candidates=2 ms=2542
+2026-11-30 00:01:27,938 INFO app.services.prospect_service: platform=YouTube status=ok candidates=6 ms=11949
+2026-11-30 00:01:27,938 INFO app.services.prospect_service: platform=Instagram status=ok candidates=8 ms=5844
+2026-11-30 00:01:27,938 INFO app.services.prospect_service: platform=WhatsApp status=ok candidates=0 ms=7771
+2026-11-30 00:01:27,938 INFO app.services.prospect_service: platform=Facebook status=ok candidates=9 ms=9052
+2026-11-30 00:01:27,938 INFO app.services.prospect_service: platform=Email status=ok candidates=0 ms=9225
+2026-11-30 00:01:27,938 INFO app.services.prospect_service: platform=Threads status=ok candidates=2 ms=14459
+2026-11-30 00:01:27,939 INFO app.services.prospect_service: candidates=29 after_prefilter=29
+2026-11-30 00:01:37,468 INFO app.services.llm_service: llm stage=relevance model=gpt-5.4-mini in=3108 out=1633 ms=9528
+2026-11-30 00:01:37,470 INFO app.services.prospect_service: relevant=19
+2026-11-30 00:01:46,466 INFO app.services.profile_extractor: website enrichment skipped for https://www.milosdubai.com: TimeoutError
+2026-11-30 00:01:46,469 INFO app.services.prospect_service: done query='Restaurant owners in Dubai UAE' prospects=19 total_ms=36193 stages={'understand': 3201, 'discover': 14460, 'relevance': 9531, 'enrich': 8996, 'consolidate': 2} llm_calls=2 llm_in=3889 llm_out=1733

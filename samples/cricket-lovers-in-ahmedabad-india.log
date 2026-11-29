@@ -1,0 +1,16 @@
+2026-11-29 23:59:47,649 INFO app.services.llm_service: llm stage=query_understanding model=gpt-5.4-mini in=781 out=92 ms=2295
+2026-11-29 23:59:47,650 INFO app.services.prospect_service: intent: {"is_valid_prospect_query":true,"rejection_reason":null,"interest":"Cricket","audience":"Cricket lovers","target_type":"individual","location":{"city":"Ahmedabad","state":"Gujarat","country":"India","country_code":"in"},"location_aliases":["Ahmedabad"],"keywords":["cricket","IPL","batting","bowling","wicket"],"role_terms":[]}
+2026-11-29 23:59:47,966 WARNING app.platforms.youtube: YouTube API quota/permission error; falling back to indexed search
+2026-11-29 23:59:55,273 INFO app.services.prospect_service: platform=Google status=ok candidates=4 ms=2275
+2026-11-29 23:59:55,274 INFO app.services.prospect_service: platform=LinkedIn status=ok candidates=3 ms=2260
+2026-11-29 23:59:55,274 INFO app.services.prospect_service: platform=X status=ok candidates=1 ms=1678
+2026-11-29 23:59:55,274 INFO app.services.prospect_service: platform=YouTube status=ok candidates=1 ms=7623
+2026-11-29 23:59:55,274 INFO app.services.prospect_service: platform=Instagram status=ok candidates=1 ms=3613
+2026-11-29 23:59:55,274 INFO app.services.prospect_service: platform=WhatsApp status=ok candidates=0 ms=3057
+2026-11-29 23:59:55,274 INFO app.services.prospect_service: platform=Facebook status=ok candidates=1 ms=5410
+2026-11-29 23:59:55,274 INFO app.services.prospect_service: platform=Email status=ok candidates=0 ms=5971
+2026-11-29 23:59:55,274 INFO app.services.prospect_service: platform=Threads status=ok candidates=1 ms=6191
+2026-11-29 23:59:55,274 INFO app.services.prospect_service: candidates=12 after_prefilter=12
+2026-11-29 23:59:59,808 INFO app.services.llm_service: llm stage=relevance model=gpt-5.4-mini in=1526 out=653 ms=4533
+2026-11-29 23:59:59,809 INFO app.services.prospect_service: relevant=2
+2026-11-29 23:59:59,809 INFO app.services.prospect_service: done query='Cricket lovers in Ahmedabad India' prospects=2 total_ms=14454 stages={'understand': 2295, 'discover': 7623, 'relevance': 4534, 'enrich': 0, 'consolidate': 0} llm_calls=2 llm_in=2307 llm_out=745

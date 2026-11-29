@@ -1,0 +1,304 @@
+{
+  "success": true,
+  "query": "Startup founders in London UK",
+  "total_prospects": 25,
+  "prospects": [
+    {
+      "name": "london founder house",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "X",
+          "link": "https://x.com/ldnfounderhouse"
+        }
+      ]
+    },
+    {
+      "name": "Founders Network",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/company/founders-network"
+        },
+        {
+          "platform": "Google",
+          "link": "https://foundersnetwork.com"
+        },
+        {
+          "platform": "YouTube",
+          "link": "https://www.youtube.com/user/foundersnetwork"
+        },
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/foundersnetwork"
+        },
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/foundersnetwork"
+        }
+      ]
+    },
+    {
+      "name": "Fernanda Guimarães",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/feguimaraess"
+        },
+        {
+          "platform": "Email",
+          "link": "mailto:infofeguimaraes@gmail.com"
+        }
+      ]
+    },
+    {
+      "name": "XENIA TCHOUMI",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Threads",
+          "link": "https://www.threads.com/@xenia"
+        },
+        {
+          "platform": "Email",
+          "link": "mailto:info@xtofficial.com"
+        }
+      ]
+    },
+    {
+      "name": "Founder and Lightning",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/founderandlightning"
+        }
+      ]
+    },
+    {
+      "name": "London Startup",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/company/startup-london"
+        }
+      ]
+    },
+    {
+      "name": "Jamelia Donaldson",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/jameliaisobsessed"
+        },
+        {
+          "platform": "Email",
+          "link": "mailto:jameliad@treasuretress.co.uk"
+        }
+      ]
+    },
+    {
+      "name": "George Greaves",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/georgegreaves_"
+        },
+        {
+          "platform": "Email",
+          "link": "mailto:georgegreavesillustration@gmail.com"
+        }
+      ]
+    },
+    {
+      "name": "Tally Bevis • The Nashville Blondie (@thenashvilleblondie",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Threads",
+          "link": "https://www.threads.com/@thenashvilleblondie"
+        }
+      ]
+    },
+    {
+      "name": "Gabrielle Luksaite",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/gabsluk"
+        },
+        {
+          "platform": "Email",
+          "link": "mailto:gabluksaite@gmail.com"
+        }
+      ]
+    },
+    {
+      "name": "Alex Massek",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/riversideblues"
+        },
+        {
+          "platform": "Email",
+          "link": "mailto:alexmassek@gmail.com"
+        }
+      ]
+    },
+    {
+      "name": "Omar H",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/omar-h-2778a629"
+        }
+      ]
+    },
+    {
+      "name": "Startup Help Squad",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/startuphelpsquad"
+        }
+      ]
+    },
+    {
+      "name": "@maria.quintiens",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Threads",
+          "link": "https://www.threads.com/@maria.quintiens"
+        }
+      ]
+    },
+    {
+      "name": "Lauren Rose ️",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/laurenuk"
+        },
+        {
+          "platform": "Email",
+          "link": "mailto:laurenrosemcgee@gmail.com"
+        }
+      ]
+    },
+    {
+      "name": "T R I N N Y",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/trinnywoodall"
+        }
+      ]
+    },
+    {
+      "name": "Kiki Moralez",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/kiki.moralez"
+        },
+        {
+          "platform": "Email",
+          "link": "mailto:officialkiki.moralez@hotmail.com"
+        }
+      ]
+    },
+    {
+      "name": "All Top Startups",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/alltopstartups"
+        }
+      ]
+    },
+    {
+      "name": "Made Simple Group",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/madesimplegroup"
+        }
+      ]
+    },
+    {
+      "name": "Marinela Bezer",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Threads",
+          "link": "https://www.threads.com/@marinelabezer"
+        }
+      ]
+    },
+    {
+      "name": "KID",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Threads",
+          "link": "https://www.threads.com/@abhishek.sajan"
+        }
+      ]
+    },
+    {
+      "name": "Lenon Muma",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Threads",
+          "link": "https://www.threads.com/@lenondmuma"
+        }
+      ]
+    },
+    {
+      "name": "Lalit Modi",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/lalitkmodi"
+        }
+      ]
+    },
+    {
+      "name": "Dan Morehead",
+      "location": "London, UK",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/dmorehead"
+        }
+      ]
+    },
+    {
+      "name": "EU-Startups",
+      "social_link": [
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/eustartups"
+        }
+      ]
+    }
+  ]
+}

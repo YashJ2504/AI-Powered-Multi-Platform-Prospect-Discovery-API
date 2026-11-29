@@ -1,0 +1,152 @@
+[
+  {
+    "query": "Football lovers in Washington DC in USA",
+    "prospects": 12,
+    "links": 13,
+    "multi_platform_prospects": 1,
+    "candidates": 46,
+    "prefiltered": 46,
+    "relevant": 12,
+    "total_ms": 20185,
+    "stage_ms": {
+      "understand": 3133,
+      "discover": 7039,
+      "relevance": 10012,
+      "enrich": 0,
+      "consolidate": 0
+    },
+    "llm_input_tokens": 5730,
+    "llm_output_tokens": 2680,
+    "platforms": {
+      "Google": "ok:7",
+      "LinkedIn": "ok:9",
+      "X": "ok:9",
+      "YouTube": "ok:4",
+      "Instagram": "ok:1",
+      "WhatsApp": "ok:0",
+      "Facebook": "ok:8",
+      "Email": "ok:3",
+      "Threads": "ok:8"
+    }
+  },
+  {
+    "query": "Digital marketing agency owners in New York USA",
+    "prospects": 25,
+    "links": 39,
+    "multi_platform_prospects": 2,
+    "candidates": 70,
+    "prefiltered": 66,
+    "relevant": 40,
+    "total_ms": 36743,
+    "stage_ms": {
+      "understand": 5158,
+      "discover": 15016,
+      "relevance": 10631,
+      "enrich": 5924,
+      "consolidate": 12
+    },
+    "llm_input_tokens": 7030,
+    "llm_output_tokens": 4026,
+    "platforms": {
+      "Google": "ok:9",
+      "LinkedIn": "ok:20",
+      "X": "ok:14",
+      "YouTube": "timeout:0",
+      "Instagram": "ok:9",
+      "WhatsApp": "ok:1",
+      "Facebook": "timeout:0",
+      "Email": "ok:1",
+      "Threads": "ok:17"
+    }
+  },
+  {
+    "query": "Startup founders in London UK",
+    "prospects": 25,
+    "links": 37,
+    "multi_platform_prospects": 9,
+    "candidates": 48,
+    "prefiltered": 47,
+    "relevant": 29,
+    "total_ms": 26949,
+    "stage_ms": {
+      "understand": 2326,
+      "discover": 14523,
+      "relevance": 7376,
+      "enrich": 2711,
+      "consolidate": 11
+    },
+    "llm_input_tokens": 6053,
+    "llm_output_tokens": 2637,
+    "platforms": {
+      "Google": "ok:7",
+      "LinkedIn": "ok:8",
+      "X": "ok:2",
+      "YouTube": "ok:2",
+      "Instagram": "ok:6",
+      "WhatsApp": "ok:0",
+      "Facebook": "ok:12",
+      "Email": "ok:6",
+      "Threads": "ok:8"
+    }
+  },
+  {
+    "query": "Cricket lovers in Ahmedabad India",
+    "prospects": 2,
+    "links": 2,
+    "multi_platform_prospects": 0,
+    "candidates": 12,
+    "prefiltered": 12,
+    "relevant": 2,
+    "total_ms": 14454,
+    "stage_ms": {
+      "understand": 2295,
+      "discover": 7623,
+      "relevance": 4534,
+      "enrich": 0,
+      "consolidate": 0
+    },
+    "llm_input_tokens": 2307,
+    "llm_output_tokens": 745,
+    "platforms": {
+      "Google": "ok:4",
+      "LinkedIn": "ok:3",
+      "X": "ok:1",
+      "YouTube": "ok:1",
+      "Instagram": "ok:1",
+      "WhatsApp": "ok:0",
+      "Facebook": "ok:1",
+      "Email": "ok:0",
+      "Threads": "ok:1"
+    }
+  },
+  {
+    "query": "Restaurant owners in Dubai UAE",
+    "prospects": 19,
+    "links": 24,
+    "multi_platform_prospects": 4,
+    "candidates": 29,
+    "prefiltered": 29,
+    "relevant": 19,
+    "total_ms": 36193,
+    "stage_ms": {
+      "understand": 3201,
+      "discover": 14460,
+      "relevance": 9531,
+      "enrich": 8996,
+      "consolidate": 2
+    },
+    "llm_input_tokens": 3889,
+    "llm_output_tokens": 1733,
+    "platforms": {
+      "Google": "ok:1",
+      "LinkedIn": "ok:2",
+      "X": "ok:2",
+      "YouTube": "ok:6",
+      "Instagram": "ok:8",
+      "WhatsApp": "ok:0",
+      "Facebook": "ok:9",
+      "Email": "ok:0",
+      "Threads": "ok:2"
+    }
+  }
+]

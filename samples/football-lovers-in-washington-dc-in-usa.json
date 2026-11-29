@@ -1,0 +1,131 @@
+{
+  "success": true,
+  "query": "Football lovers in Washington DC in USA",
+  "total_prospects": 12,
+  "prospects": [
+    {
+      "name": "Darius Smith",
+      "location": "Washington DC, USA",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/darius-smith-ab196676"
+        }
+      ]
+    },
+    {
+      "name": "Matt Hayes",
+      "location": "Washington DC-Baltimore Area",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/matthayes25"
+        }
+      ]
+    },
+    {
+      "name": "Terry Roy",
+      "location": "Washington DC-Baltimore Area",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/terry-roy-bsg"
+        }
+      ]
+    },
+    {
+      "name": "Julius C. Johnson",
+      "location": "Washington, District of Columbia, United States",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/juliusjohnson632"
+        }
+      ]
+    },
+    {
+      "name": "Lauren Greenfield",
+      "location": "Washington, District of Columbia, United States",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/lauren-greenfield-4a244227"
+        }
+      ]
+    },
+    {
+      "name": "Jon Radke",
+      "location": "Washington DC, USA",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/jonradke"
+        }
+      ]
+    },
+    {
+      "name": "Mali Friedman",
+      "location": "Washington DC-Baltimore Area",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/mali-friedman-90090114"
+        }
+      ]
+    },
+    {
+      "name": "Briana Miller",
+      "location": "Washington, District of Columbia, United States",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/briana-millerbu"
+        }
+      ]
+    },
+    {
+      "name": "@ethanhgardner",
+      "location": "Washington DC, USA",
+      "social_link": [
+        {
+          "platform": "Threads",
+          "link": "https://www.threads.com/@ethanhgardner"
+        }
+      ]
+    },
+    {
+      "name": "Alexis Wainwright",
+      "location": "Washington DC, USA",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/alexiswainwright_tv"
+        },
+        {
+          "platform": "Email",
+          "link": "mailto:alexisinquiries78@gmail.com"
+        }
+      ]
+    },
+    {
+      "name": "@gldnobsession",
+      "location": "Washington DC, USA",
+      "social_link": [
+        {
+          "platform": "Threads",
+          "link": "https://www.threads.com/@gldnobsession"
+        }
+      ]
+    },
+    {
+      "name": "@adamschefter",
+      "location": "Washington DC, USA",
+      "social_link": [
+        {
+          "platform": "Threads",
+          "link": "https://www.threads.com/@adamschefter"
+        }
+      ]
+    }
+  ]
+}

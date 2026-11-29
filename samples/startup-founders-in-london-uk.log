@@ -1,0 +1,18 @@
+2026-11-29 23:59:20,729 INFO app.services.llm_service: llm stage=query_understanding model=gpt-5.4-mini in=781 out=101 ms=2326
+2026-11-29 23:59:20,729 INFO app.services.prospect_service: intent: {"is_valid_prospect_query":true,"rejection_reason":null,"interest":"Startups","audience":"Startup founders","target_type":"business","location":{"city":"London","state":null,"country":"UK","country_code":"gb"},"location_aliases":["London","London, UK","London UK"],"keywords":["Startups","startup","founder","founders","entrepreneur"],"role_terms":["founder","co-founder","CEO"]}
+2026-11-29 23:59:21,100 WARNING app.platforms.youtube: YouTube API quota/permission error; falling back to indexed search
+2026-11-29 23:59:35,253 INFO app.services.prospect_service: platform=Google status=ok candidates=7 ms=2736
+2026-11-29 23:59:35,253 INFO app.services.prospect_service: platform=LinkedIn status=ok candidates=8 ms=5098
+2026-11-29 23:59:35,253 INFO app.services.prospect_service: platform=X status=ok candidates=2 ms=3463
+2026-11-29 23:59:35,253 INFO app.services.prospect_service: platform=YouTube status=ok candidates=2 ms=14523
+2026-11-29 23:59:35,253 INFO app.services.prospect_service: platform=Instagram status=ok candidates=6 ms=9251
+2026-11-29 23:59:35,253 INFO app.services.prospect_service: platform=WhatsApp status=ok candidates=0 ms=7003
+2026-11-29 23:59:35,253 INFO app.services.prospect_service: platform=Facebook status=ok candidates=12 ms=9980
+2026-11-29 23:59:35,253 INFO app.services.prospect_service: platform=Email status=ok candidates=6 ms=13412
+2026-11-29 23:59:35,253 INFO app.services.prospect_service: platform=Threads status=ok candidates=8 ms=12992
+2026-11-29 23:59:35,254 INFO app.services.prospect_service: candidates=48 after_prefilter=47
+2026-11-29 23:59:39,025 INFO app.services.llm_service: llm stage=relevance model=gpt-5.4-mini in=1231 out=399 ms=3766
+2026-11-29 23:59:42,627 INFO app.services.llm_service: llm stage=relevance model=gpt-5.4-mini in=4041 out=2137 ms=7372
+2026-11-29 23:59:42,627 INFO app.services.relevance_service: dropped https://about.startupgrind.com: evidence not found in source
+2026-11-29 23:59:42,629 INFO app.services.prospect_service: relevant=29
+2026-11-29 23:59:45,352 INFO app.services.prospect_service: done query='Startup founders in London UK' prospects=25 total_ms=26949 stages={'understand': 2326, 'discover': 14523, 'relevance': 7376, 'enrich': 2711, 'consolidate': 11} llm_calls=3 llm_in=6053 llm_out=2637

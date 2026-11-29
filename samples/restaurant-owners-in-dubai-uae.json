@@ -1,0 +1,217 @@
+{
+  "success": true,
+  "query": "Restaurant owners in Dubai UAE",
+  "total_prospects": 19,
+  "prospects": [
+    {
+      "name": "Siraj Dubai",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/sirajrestaurant"
+        },
+        {
+          "platform": "Phone",
+          "link": "tel:+971586012134"
+        }
+      ]
+    },
+    {
+      "name": "Zou Zou Turkish Lebanese Restaurant (@zouzoudubai",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/zouzoudubai"
+        }
+      ]
+    },
+    {
+      "name": "HYU Restaurant",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/hyurestaurant"
+        },
+        {
+          "platform": "Phone",
+          "link": "tel:+97142445949"
+        },
+        {
+          "platform": "Phone",
+          "link": "tel:+971502273004"
+        }
+      ]
+    },
+    {
+      "name": "ROKA • Dubai",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/rokarestaurant.dxb"
+        }
+      ]
+    },
+    {
+      "name": "Jehangirs Restaurant",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/jehangirs.restaurant"
+        },
+        {
+          "platform": "Phone",
+          "link": "tel:+97145916167"
+        }
+      ]
+    },
+    {
+      "name": "Aisha Shakoor",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/in/aisha-shakoor-924777243"
+        }
+      ]
+    },
+    {
+      "name": "Mara Lounge Restaurant",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/mara.lounge"
+        }
+      ]
+    },
+    {
+      "name": "Asha's Restaurant",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Instagram",
+          "link": "https://www.instagram.com/ashasrestaurant"
+        }
+      ]
+    },
+    {
+      "name": "Komedor Restaurant Dubai",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/komedoruae"
+        },
+        {
+          "platform": "Phone",
+          "link": "tel:+971568680639"
+        }
+      ]
+    },
+    {
+      "name": "Namah 25 Degrees North Restaurant Group Dubai",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "LinkedIn",
+          "link": "https://www.linkedin.com/company/25-degrees-north"
+        }
+      ]
+    },
+    {
+      "name": "Ibn AlBahr",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/ibnalbahrdxb"
+        }
+      ]
+    },
+    {
+      "name": "Deniz Restaurant",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/denizdubai"
+        }
+      ]
+    },
+    {
+      "name": "Milos Restaurant Dubai",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Google",
+          "link": "https://www.milosdubai.com"
+        }
+      ]
+    },
+    {
+      "name": "Paluto Restaurant",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/palutouae"
+        }
+      ]
+    },
+    {
+      "name": "Peshwa Restaurant Dubai",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "YouTube",
+          "link": "https://www.youtube.com/@peshwarestaurantdubai59"
+        }
+      ]
+    },
+    {
+      "name": "Terra Mia Dubai Italian Restaurant & Pizzeria",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "YouTube",
+          "link": "https://www.youtube.com/@terramiadubai"
+        }
+      ]
+    },
+    {
+      "name": "Nine Squares Restaurant",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Facebook",
+          "link": "https://www.facebook.com/ninesquaresrestaurant"
+        }
+      ]
+    },
+    {
+      "name": "LUSANIYA AFRICAN RESTAURANT DUDAI",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "YouTube",
+          "link": "https://www.youtube.com/@lusaniyaafricanrestaurantdudai"
+        }
+      ]
+    },
+    {
+      "name": "Alexandros Pavlopoulos",
+      "location": "Dubai, UAE",
+      "social_link": [
+        {
+          "platform": "Threads",
+          "link": "https://www.threads.com/@chefsperxos"
+        }
+      ]
+    }
+  ]
+}
